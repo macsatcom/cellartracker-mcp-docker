@@ -13,7 +13,7 @@ FROM ghcr.io/open-webui/mcpo:git-788ff92
 #  - reproducible builds
 #  - avoids the "npx local-resolution footgun" the upstream README warns
 #    about (npx resolving to a stale local checkout instead of the registry)
-ARG CT_MCP_VERSION=0.5.5
+ARG CT_MCP_VERSION=0.5.6
 RUN npm install -g cellartracker-mcp@${CT_MCP_VERSION} && npm cache clean --force
 
 # Non-root user: this container holds real CellarTracker account credentials
